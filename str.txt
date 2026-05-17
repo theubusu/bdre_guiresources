@@ -1,0 +1,16 @@
+entry - 48 bytes
+
+u32		image ID
+u32		image type (0 - bitmap, 3 - PNG)
+u32		? 6 always in PNG, 6/7 in Bitmap
+u32		unused/padding (empty)
+
+u32		width
+u32		height
+u32		? 0x200000 always in PNGs, 0x200000/0x80000 for Bitmaps
+u32		? either 0 or 1
+
+u32		? unk
+u32		? possibly pallete ID, 0xFFFFFFFF in PNGs
+u32		size
+u32		unused/padding (empty)
